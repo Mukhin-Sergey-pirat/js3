@@ -1,0 +1,16 @@
+'use strict';
+let box;
+console.log("Переменная создана. Значение:", box);
+console.log("Поездка началась.");
+// const lenth = 30;
+// const speed = 60;
+const userlenth = parseInt(prompt("Введите расстояние до пункта назначения (км):"));
+const userSpeed = parseInt(prompt("Введите комфортную скорость (км/ч):"));
+const lenth = userlenth;
+const speed = userSpeed;
+const tripTime = (lenth / speed) * 60;
+const halfTripTime = tripTime/2;
+console.log("Осталось минут:", tripTime,"!", "Скорость:", speed, "км/ч.", "Расстояние:", lenth, "км.");
+console.log("прошло",halfTripTime,"минут.");
+const lenth2 = (halfTripTime * speed) / 60;
+console.log("Осталось минут:", halfTripTime,"!", "Скорость:", speed, "км/ч.", "Расстояние:", lenth2, "км.");
